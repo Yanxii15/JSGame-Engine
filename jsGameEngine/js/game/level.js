@@ -14,7 +14,6 @@ class Level extends Game {
 
         //Spawngn he player
         this.addGameObject(this.player);
-        th
     }
 }
 
